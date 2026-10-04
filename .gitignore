@@ -1,0 +1,29 @@
+# Compiled output
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.so
+*.pdb
+*.ilk
+*.out
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Local configuration and PT4 runtime files
+.vscode/
+.idea/
+*.lnk
+*.tmp
+*.temp
+*.dat
+*.var
+*.ini
+*.zip
+.DS_Store
+Thumbs.db
+build/
+Debug/
+Release/
